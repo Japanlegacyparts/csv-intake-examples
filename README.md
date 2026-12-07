@@ -24,7 +24,7 @@ The current complete download is **Complete kit with comparison review counts (2
 
 For recurring order, customer or inventory CSV handoffs: compare the previous and new file by one stable ID, then validate the new file against agreed import rules. The paid download includes both local tools, a one-job runner and English/Japanese guides. One-time USD 9 base price; review the final checkout total and terms. Python 3.10+ is required. The combined workflow uses UTF-8 CSVs, 1 ID, 1–10 selected comparison columns, at most 10,000,000 bytes per file and 10,000 rows across both files. No automatic repair or live-system import is included.
 
-This repository remains free example data and reports, not the runnable paid kit. After purchase, use **View content → Start here - complete kit with one-job workflow (2026-11-10) → WORKFLOW_EN.md**. Existing owners should download their purchase again without repurchasing. The original examples and instructions follow.
+This repository remains free example data and reports, not the runnable paid kit. After purchase, use **View content → Complete kit with comparison review counts (2026-11-14) → WORKFLOW_EN.md**. Existing owners should download their purchase again without repurchasing. The original examples and instructions follow.
 
 
 ## Create the import contract in English
